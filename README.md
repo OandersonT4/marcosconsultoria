@@ -1,5 +1,12 @@
 # marcosconsultoria.com.br
 
+## Fora do ar (desde 31/12/2026)
+
+Pedido do Anderson (14/12/2026): o site sai do ar em 31/12/2026 e as cobranças foram suspensas até o cliente pedir para voltar (e pagar).
+Todas as páginas HTML viraram um aviso "Este site está temporariamente fora do ar" (`noindex`); imagens, CSS e JS continuam no
+repositório e na VPS (o envio nunca apaga). **Para voltar ao ar:** reverta o commit "Fora do ar" (`git revert <commit>`) num PR,
+junte na `main` e rode "Publicar no site" (simular, depois publicar).
+
 Site da MR Gestão e Assessoria (Marcos Rodrigues). HTML, CSS e JavaScript sem build.
 
 - `index.html`: página inicial (desde 24/11/2026, pedido do Anderson): entrada com **3 portas** (Consultoria, Palestra, Produtos), a faixa de marcas e "Quem é Marcos". O catálogo em destaque e o resumo da consultoria saíram do Início (estão nas próprias páginas).
