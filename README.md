@@ -1,5 +1,13 @@
 # marcosconsultoria.com.br
 
+## Tirar do ar e pôr no ar (desde 14/12/2026)
+
+Botão no painel do Holofote: **Produção › Sites › Sites no ar**. Ele liga ou desliga a variável `SITE_FORA_DO_AR` (valor `sim`) em
+Settings › Secrets and variables › Actions › Variables e roda o "Publicar no site" em publicar. Com ela ligada, toda página `.html`
+vira o aviso de `docs/fora-do-ar.html` ("Este site está temporariamente fora do ar", `noindex`) antes do envio; desligada, sai o
+site normal da `main`. O código da `main` não muda, e quem rodar o "Publicar no site" à mão também respeita a variável.
+O workflow sempre simula antes de enviar, nunca apaga nada da VPS e no fim confere no ar se o aviso aparece (ou sumiu).
+
 Site da MR Gestão e Assessoria (Marcos Rodrigues). HTML, CSS e JavaScript sem build.
 
 - `index.html`: página inicial (desde 24/11/2026, pedido do Anderson): entrada com **3 portas** (Consultoria, Palestra, Produtos), a faixa de marcas e "Quem é Marcos". O catálogo em destaque e o resumo da consultoria saíram do Início (estão nas próprias páginas).
